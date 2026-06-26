@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>SkillMatch AI V23</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<div class="logo">
+🧠 SkillMatch AI
+</div>
+
+<button onclick="openTab('resume')">
+📄 Resume
+</button>
+
+<button onclick="openTab('career')">
+💬 AI Career
+</button>
+
+<button onclick="openTab('history')">
+📊 History
+</button>
+
+</div>
+
+
+<!-- MAIN -->
+<div class="main">
+
+<!-- STATS -->
+<div class="stats">
+
+<div class="stat">
+<h2 id="resumeCount">0</h2>
+<p>Resumes</p>
+</div>
+
+<div class="stat">
+<h2 id="skillCount">0</h2>
+<p>Skills</p>
+</div>
+
+<div class="stat">
+<h2>V23</h2>
+<p>Version</p>
+</div>
+
+</div>
+
+
+<!-- RESUME -->
+<section id="resume">
+
+<div class="glass-card">
+
+<h1>🧠 AI Resume Analyzer</h1>
+
+<p>Upload or paste resume</p>
+
+<input
+type="file"
+id="resumeFile"
+accept=".txt">
+
+<div id="fileName">
+No file selected
+</div>
+
+<textarea
+id="resumeText"
+placeholder="Paste resume here...">
+</textarea>
+
+<button onclick="analyzeResume()">
+Analyze Resume
+</button>
+
+</div>
+
+</section>
+
+
+<!-- CAREER -->
+<section id="career" style="display:none">
+
+<div class="card">
+
+<h1>💬 AI Resume Chat</h1>
+
+<textarea
+id="question"
+placeholder="Ask AI about resume or career...">
+</textarea>
+
+<button onclick="askAI()">
+Ask AI
+</button>
+
+</div>
+
+</section>
+
+
+<!-- HISTORY -->
+<section id="history" style="display:none">
+
+<div class="card">
+
+<h1>📊 History</h1>
+
+<div id="historyBox">
+Empty
+</div>
+
+</div>
+
+</section>
+
+
+<!-- OUTPUT -->
+<div id="output">
+Upload resume to start analysis...
+</div>
+
+</div>
+
+</div>
+
+
+<!-- LOAD ORDER IMPORTANT -->
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
